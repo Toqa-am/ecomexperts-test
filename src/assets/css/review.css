@@ -1,0 +1,332 @@
+.bundle-review {
+    background-color: var(--secondry-bg);
+    top: 49.4px;
+    left: 919px;
+    border-radius: 10px;
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    opacity: 1;
+
+}
+
+.panel-title {
+    font-family: Gilroy-Medium;
+    font-weight: 400;
+    font-style: ☞;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 1.6px;
+    vertical-align: middle;
+    text-transform: uppercase;
+    padding: 0 15px 0 15px;
+
+
+}
+
+.panel-header {
+    width: 399;
+    height: 12;
+    padding-right: 15px;
+    padding-left: 15px;
+    opacity: 1;
+
+}
+
+.divider {
+    border-top: solid 1px #CED6DE;
+    width: 100%;
+}
+
+.title {
+    font-family: Gilroy-SemiBold;
+    font-weight: 400;
+    font-style: ☞;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0.6px;
+    vertical-align: middle;
+    color: var(--text-h);
+
+}
+
+.title-desc {
+    font-family: Gilroy-Medium;
+    font-weight: 400;
+    font-style: ☞;
+    font-size: 14px;
+    line-height: 130%;
+    letter-spacing: 0.6px;
+    vertical-align: middle;
+    color: var(--text);
+
+}
+
+.review-panel {
+
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    gap: 10px;
+    opacity: 1;
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+.review-panel .inactive-quantity-btn {
+    background: #F0F4F7;
+}
+
+.review-panel-header {
+    width: 350;
+    height: 63;
+    gap: 5px;
+    opacity: 1;
+
+}
+
+.review-panel-content {
+    width: 350;
+    height: 508;
+    gap: 10px;
+    opacity: 1;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.review-bundle {
+    padding-top: 15px;
+    gap: 8px;
+    opacity: 1;
+    border-top-width: 1px;
+    display: flex;
+    flex-direction: column;
+
+    border-color: var(--gray-border);
+}
+
+.review-bundle h4 {
+    font-family: Gilroy-Regular;
+    font-weight: 400;
+    font-style: ☞;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 3%;
+    text-transform: uppercase;
+    color: var(--gray-C-500);
+
+}
+
+.bundle-item {
+    display: flex;
+    gap: 16px;
+    opacity: 1;
+    justify-content: space-between;
+
+
+}
+
+.plan-bundle {
+    justify-content: space-between;
+}
+
+.bundle-item .details {
+    display: flex;
+    gap: 12px;
+    opacity: 1;
+    align-items: center;
+
+}
+
+.bundle-item .details .name {
+    font-family: Gilroy-Medium;
+    font-weight: 400;
+    font-style: ☞;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0.5%;
+    color: var(--Gray-C-Obsidian);
+    width: 162px;
+    height: 16px;
+    opacity: 1;
+    text-align: start;
+
+
+
+}
+
+.bundle-item img {
+    background: #FFFFFF;
+    width: 41px;
+    height: 41px;
+    opacity: 1;
+    border-radius: 5px;
+
+}
+
+.bundle-item .plan-img {
+    background: transparent;
+
+    width: 20px;
+    height: 23.703702926635742px;
+    opacity: 1;
+    border-radius: 5px;
+
+}
+
+.bundle-item .details .quantity {
+    display: flex;
+    align-items: center;
+
+}
+
+.quantity-btn {
+    background-color: white;
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    gap: 10px;
+    opacity: 1;
+    align-content: space-evenly;
+    vertical-align: middle;
+
+
+}
+
+.quantity-btn svg {
+    width: 8px;
+    height: 9.600000381469727px;
+    opacity: 1;
+    margin: auto;
+
+}
+
+.price {
+    font-family: Gilroy-Medium;
+    font-weight: 400;
+    font-style: ☞;
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0.5%;
+    text-align: right;
+    vertical-align: middle;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.price .before {
+
+    text-decoration: line-through;
+    color: var(--gray-c-600);
+}
+
+.price .after {
+    color: var(--primary);
+}
+
+.review-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    opacity: 1;
+    padding-right: 20px;
+    padding-bottom: 31px;
+    padding-left: 20px;
+
+}
+
+.save-system {
+    font-family: Gilroy-RegularItalic;
+    font-weight: 400;
+    font-style: ☞;
+    font-size: 14px;
+    line-height: 120%;
+    letter-spacing: -0.02px;
+    text-align: center;
+    vertical-align: middle;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+
+}
+
+.savings {
+    font-family: Gilroy-SemiBold;
+    font-weight: 400;
+    font-style: ☞;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: -0.06px;
+    text-align: center;
+    vertical-align: middle;
+    color: var(--green);
+
+}
+
+.review-footer .total {
+
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.price-badge {
+    display: flex;
+
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-end;
+    align-self: center;
+}
+
+.satisfaction {
+    width: 78px;
+    height: 78px;
+
+}
+
+.guarantee-desc {
+    height: fit-content;
+    align-self: center;
+    color: #1F1F1F;
+
+}
+
+.guarantee-desc span {
+    font-family: Gilroy-Regular;
+    font-weight: 200;
+
+
+}
+
+.review-footer .price {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.review-footer .price .after {
+    font-size: 24px;
+}
+
+.review-footer .price .before {
+    font-size: 18px;
+}
+
+
+
+
+.checkout {
+    display: flex;
+    flex-direction: column;
+    padding-top: 10px;
+    gap: 4px;
+    opacity: 1;
+
+}

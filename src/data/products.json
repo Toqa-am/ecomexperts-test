@@ -1,0 +1,345 @@
+{
+  "currency": "USD",
+  "steps": [
+    {
+      "id": "cameras",
+      "number": 1,
+      "title": "Choose your cameras",
+      "category": "cameras",
+      "nextLabel": "Choose your plan",
+      "icon":"src/assets/images/icons/camera.svg"
+    },
+    {
+      "id": "plan",
+      "number": 2,
+      "title": "Choose your plan",
+      "icon":"src/assets/images/icons/plan.svg",
+      "category": "plan",
+      "nextLabel": "Choose your sensors"
+    },
+    {
+      "id": "sensors",
+      "number": 3,
+      "title": "Choose your sensors",
+      "icon":"src/assets/images/icons/sensors.svg",
+      "category": "sensors",
+      "nextLabel": "Add extra protection"
+    },
+    {
+      "id": "protection",
+      "number": 4,
+      "title": "Add extra protection",
+      "icon":"src/assets/images/icons/extra.svg",
+      "category": "accessories",
+      "nextLabel": null
+    }
+  ],
+  "products": [
+    {
+      "id": "cam-v4",
+      "stepId": "cameras",
+      "category": "cameras",
+      "name": "Wyze Cam v4",
+      "description": "The clearest Wyze Cam ever made.",
+      "image": "src/assets/images/wyze-cam-v4-white.png",
+      "learnMoreUrl": "#",
+      "discountBadge": "Save 22%",
+      "showInBuilder": true,
+      "variants": [
+        {
+          "id": "cam-v4-white",
+          "name": "White",
+          "swatch": "#F5F5F2",
+          "image": "src/assets/images/wyze-cam-v4-white.png",
+          "price": 27.98,
+          "compareAtPrice": 35.98
+        },
+        {
+          "id": "cam-v4-grey",
+          "name": "Grey",
+          "swatch": "#858585",
+          "image": "src/assets/images/wyze-cam-v4-grey.png",
+          "price": 27.98,
+          "compareAtPrice": 35.98
+        },
+        {
+          "id": "cam-v4-black",
+          "name": "Black",
+          "swatch": "#222222",
+          "image": "src/assets/images/wyze-cam-v4-black.png",
+          "price": 27.98,
+          "compareAtPrice": 35.98
+        }
+      ],
+      "initialActiveVariantId": "cam-v4-white"
+    },
+    {
+      "id": "cam-pan-v3",
+      "stepId": "cameras",
+      "category": "cameras",
+      "name": "Wyze Cam Pan v3",
+      "description": "360° pan and 180° tilt security camera. Learn more about its features.",
+      "image": "src/assets/images/wyze-cam-pan-v3-white.png",
+      "learnMoreUrl": "#",
+      "discountBadge": "Save 12%",
+      "showInBuilder": true,
+      "variants": [
+        {
+          "id": "cam-pan-v3-white",
+          "name": "White",
+          "swatch": "#F5F5F2",
+          "image": "src/assets/images/wyze-cam-pan-v3-white.png",
+          "price": 23.99,
+          "compareAtPrice": 29.99
+        },
+        {
+          "id": "cam-pan-v3-black",
+          "name": "Black",
+          "swatch": "#222222",
+          "image": "src/assets/images/wyze-cam-pan-v3-black.png",
+          "price": 23.99,
+          "compareAtPrice": 29.99
+        }
+      ],
+      "initialActiveVariantId": "cam-pan-v3-white"
+    },
+    {
+      "id": "cam-floodlight-v2",
+      "stepId": "cameras",
+      "category": "cameras",
+      "name": "Wyze Cam Floodlight v2",
+      "description": "2K floodlight camera with a 160° wide-angle view for your garage.",
+      "image": "src/assets/images/wyze-cam-floodlight-white.png",
+      "learnMoreUrl": "#",
+      "discountBadge": "Save 22%",
+      "showInBuilder": true,
+      "variants": [
+        {
+          "id": "cam-floodlight-white",
+          "name": "White",
+          "swatch": "#F5F5F2",
+          "image": "src/assets/images/wyze-cam-floodlight-white.png",
+          "price": 69.98,
+          "compareAtPrice": 89.98
+        },
+        {
+          "id": "cam-floodlight-black",
+          "name": "Black",
+          "swatch": "#222222",
+          "image": "src/assets/images/wyze-cam-floodlight-black.png",
+          "price": 69.98,
+          "compareAtPrice": 89.98
+        }
+      ],
+      "initialActiveVariantId": "cam-floodlight-white"
+    },
+    {
+      "id": "duo-cam-doorbell",
+      "stepId": "cameras",
+      "category": "cameras",
+      "name": "Wyze Duo Cam Doorbell",
+      "description": "See more. Talk less. Two cameras. The porch protection.",
+      "image": "src/assets/images/wyze-duo-cam-doorbell.png",
+      "learnMoreUrl": "#",
+      "showInBuilder": true,
+      "variants": [
+        {
+          "id": "duo-cam-doorbell-default",
+          "name": "Default",
+          "image": "src/assets/images/wyze-duo-cam-doorbell.png",
+          "price": 69.98
+        }
+      ],
+      "initialActiveVariantId": "duo-cam-doorbell-default"
+    },
+    {
+      "id": "battery-cam-pro",
+      "stepId": "cameras",
+      "category": "cameras",
+      "name": "Wyze Battery Cam Pro",
+      "description": "Protect anywhere. See everything in 2.5K HDR. No power or electrician needed.",
+      "image": "src/assets/images/wyze-battery-cam-pro-white.png",
+      "learnMoreUrl": "#",
+      "showInBuilder": true,
+      "variants": [
+        {
+          "id": "battery-cam-white",
+          "name": "White",
+          "swatch": "#F5F5F2",
+          "image": "src/assets/images/wyze-battery-cam-pro-white.png",
+          "price": 89.98
+        },
+        {
+          "id": "battery-cam-black",
+          "name": "Black",
+          "swatch": "#222222",
+          "image": "src/assets/images/wyze-battery-cam-pro-black.png",
+          "price": 89.98
+        }
+      ],
+      "initialActiveVariantId": "battery-cam-white"
+    },
+    {
+      "id": "cam-unlimited",
+      "stepId": "plan",
+      "category": "plan",
+      "name": "Cam Unlimited",
+      "description": "Unlimited camera coverage with advanced security features.",
+      "image": "src/assets/images/plan.svg",
+      "learnMoreUrl": "#",
+      "showInBuilder": true,
+      "billingPeriod": "month",
+      "variants": [
+        {
+          "id": "cam-unlimited-default",
+          "name": "Monthly",
+          "image": "src/assets/images/plan.svg",
+          "price": 9.99,
+          "compareAtPrice": 12.99,
+          "priceSuffix": "/mo"
+        }
+      ],
+      "initialActiveVariantId": "cam-unlimited-default"
+    },
+    {
+      "id": "sense-motion",
+      "stepId": "sensors",
+      "category": "sensors",
+      "name": "Wyze Sense Motion",
+      "description": "Detect movement and receive alerts when activity is detected.",
+      "image": "src/assets/images/wyze-sense-motion.png",
+      "learnMoreUrl": "#",
+      "showInBuilder": true,
+      "variants": [
+        {
+          "id": "sense-motion-default",
+          "name": "Default",
+          "image": "src/assets/images/wyze-sense-motion.png",
+          "price": 29.99,
+          "compareAtPrice": 29.99
+        }
+      ],
+      "initialActiveVariantId": "sense-motion-default"
+    },
+    {
+      "id": "sense-hub",
+      "stepId": "sensors",
+      "category": "sensors",
+      "name": "Wyze Sense Hub (Required)",
+      "description": "Central hub required to connect and manage compatible sensors.",
+      "image": "src/assets/images/wyze-sense-hub.png",
+      "learnMoreUrl": "#",
+      "showInBuilder": true,
+      "isRequired": true,
+      "variants": [
+        {
+          "id": "sense-hub-default",
+          "name": "Default",
+          "image": "src/assets/images/wyze-sense-hub.png",
+          "price": 0,
+          "compareAtPrice": 29.99,
+          "isFree": true
+        }
+      ],
+      "initialActiveVariantId": "sense-hub-default"
+    },
+    {
+      "id": "entry-sensor",
+      "stepId": "sensors",
+      "category": "sensors",
+      "name": "Wyze Entry Sensor",
+      "description": "Know when doors and windows are opened or closed.",
+      "image": "src/assets/images/wyze-sense-entry-sensor-wyze.avif",
+      "learnMoreUrl": "#",
+      "showInBuilder": true,
+      "variants": [
+        {
+          "id": "entry-sensor-default",
+          "name": "Default",
+          "image": "src/assets/images/wyze-sense-entry-sensor-wyze.avif",
+          "price": 19.99,
+          "compareAtPrice": 24.99
+        }
+      ],
+      "initialActiveVariantId": "entry-sensor-default"
+    },
+    {
+      "id": "microsd-256",
+      "stepId": "protection",
+      "category": "accessories",
+      "name": "Wyze MicroSD Card (256GB)",
+      "description": "Add local video storage for compatible Wyze cameras.",
+      "image": "src/assets/images/wyze-microsd-256.png",
+      "learnMoreUrl": "#",
+      "showInBuilder": true,
+      "variants": [
+        {
+          "id": "microsd-256-default",
+          "name": "256GB",
+          "price": 20.98,
+          "compareAtPrice": 29.96
+        }
+      ],
+      "initialActiveVariantId": "microsd-256-default"
+    },
+    {
+      "id": "cam-mount-kit",
+      "stepId": "protection",
+      "category": "accessories",
+      "name": "Outdoor Camera Mount Kit",
+      "description": "Flexible mounting accessories for a more secure camera setup.",
+      "image": "src/assets/images/Outdoor-Camera-Kit.webp",
+      "learnMoreUrl": "#",
+      "showInBuilder": true,
+      "variants": [
+        {
+          "id": "cam-mount-kit-default",
+          "name": "Default",
+          "price": 14.99,
+          "compareAtPrice": 19.99
+        }
+      ],
+      "initialActiveVariantId": "cam-mount-kit-default"
+    }
+  ],
+  "initialBundle": {
+    "quantities": {
+      "cam-v4-white": 1,
+      "cam-pan-v3-white": 2,
+      "sense-motion-default": 2,
+      "sense-hub-default": 1,
+      "microsd-256-default": 2,
+      "cam-unlimited-default": 1
+    },
+    "activeVariants": {
+      "cam-v4": "cam-v4-white",
+      "cam-pan-v3": "cam-pan-v3-white",
+      "cam-floodlight-v2": "cam-floodlight-white",
+      "battery-cam-pro": "battery-cam-white",
+      "cam-plus": "cam-plus-monthly",
+      "cam-unlimited": "cam-unlimited-default",
+      "sense-motion": "sense-motion-default",
+      "sense-hub": "sense-hub-default",
+      "entry-sensor": "entry-sensor-default",
+      "microsd-256": "microsd-256-default",
+      "cam-mount-kit": "cam-mount-kit-default",
+      "duo-cam-doorbell": "duo-cam-doorbell-default"
+    },
+    "activeStep": 0
+  },
+  "shipping": {
+    "id": "fast-shipping",
+    "name": "Fast Shipping",
+    "price": 0,
+    "compareAtPrice": 5.99,
+    "initiallyIncluded": true
+  },
+  "_notes": [
+    "Prices, names, quantities and product copy visible in the supplied screenshot are represented where legible; variant IDs and image paths are implementation placeholders.",
+    "Products and prices for steps 2–4 that are not visible in the screenshot are illustrative sample data created to complete the prototype structure. Replace them if the employer supplies more exact product data.",
+    "The initial bundle quantities reproduce the visible selected items: Cam v4 x1, Cam Pan v3 x2, Sense Motion x2, Sense Hub x1, MicroSD 256GB x2, and Cam Unlimited x1.",
+    "The screenshot shows a monthly plan and free shipping. Keep billingPeriod/priceSuffix and shipping separate from one-time product totals in pricing logic.",
+    "All products use a variants array. Products without selectable variants have one default variant so quantity handling can use one consistent model.",
+    "Image paths are local placeholders. Add the matching product images under publicsrc/assets/images or replace paths with supplied assets."
+  ]
+}

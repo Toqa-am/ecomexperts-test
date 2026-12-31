@@ -1,0 +1,198 @@
+
+/* Product Card */
+
+.productCard {
+    width: 361.5px;
+    /* height: 159px; */
+    display: flex;
+  
+    border-radius: 10px;
+    gap: 19px;
+    opacity: 1;
+    /* border-width: 2px; */
+    padding: 11px;
+    background: #FFFFFF;
+    /* border: 2px solid #4E2FD2B2 */
+  
+  }
+  
+  .productCard img {
+    width: 101px;
+    max-width: 101px;
+    height: 137px;
+    border-radius: 5px;
+    opacity: 1;
+  
+  }
+  
+  .selected-product {
+    border: 2px solid #4E2FD2B2
+  }
+  
+  .title-desc {
+    display: flex;
+    flex-direction: column;
+    width: 219.5;
+    height: 56;
+    gap: 8px;
+    opacity: 1;
+  
+  }
+  
+  .productCard .badge {
+    border-radius: 10px;
+  }
+  
+  .title-desc h3 {
+  
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0.6px;
+    vertical-align: middle;
+    color: #1F1F1F;
+    font-weight: bolder;
+  
+  
+  }
+  
+  .title-desc span {
+  
+    font-size: 12px;
+    line-height: 130%;
+    letter-spacing: 0.6px;
+    vertical-align: middle;
+  
+  }
+  
+  .title-desc span span {
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+    text-decoration-skip-ink: auto;
+    color: #0000EE;
+  
+  }
+  
+  .product-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .productCard .active-quantity-btn {
+    background: #F0F4F7;
+  
+  
+  }
+  
+  .productCard .inactive-quantity-btn {
+    border: 2px solid #E6EBF0
+  }
+  
+  .productCard-footer {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+  }
+  
+  .productCard-footer .price {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    /* width: 129.5px; */
+    height: 35px;
+    opacity: 1;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0.6px;
+    text-align: right;
+    vertical-align: middle;
+  
+  }
+  
+  .productCard-footer .price .before {
+  
+    text-decoration: line-through;
+    color: #D8392B;
+  
+  
+  
+  }
+  
+  .productCard-footer .price .after {
+    color: #575757;
+  }
+  
+  .variants {
+    display: flex;
+    gap: 6px;
+  }
+  
+  .variant-card {
+    display: flex;
+    width: 65px;
+    height: 26px;
+    padding-top: 1px;
+    padding-right: 5px;
+    padding-bottom: 1px;
+    padding-left: 5px;
+    opacity: 1;
+    border-radius: 2px;
+    border-width: 0.5px;
+    background: #FFFFFF;
+    border: 0.5px solid #CCCCCC
+  }
+  
+  .variant-card img {
+    width: 23px;
+    height: 22px;
+    opacity: 1;
+    border-radius: 5px;
+  
+  
+  }
+  
+  .variant-card span {
+  
+    font-size: 10px;
+    line-height: 100%;
+    letter-spacing: 0.6px;
+    vertical-align: middle;
+    color: #1F1F1F;
+    height: fit-content;
+    align-self: center;
+  
+  }
+  
+  .variant-card.active {
+    background: #1DF0BB0A;
+    border: 0.5px solid #0AA288
+  }
+  
+  .next-step-btn {
+    /* width: 242px; */
+    height: 39px;
+    border-radius: 7px;
+    padding-top: 5px;
+    padding-right: 24px;
+    padding-bottom: 5px;
+    padding-left: 24px;
+    gap: 10px;
+    opacity: 1;
+    border-width: 1px;
+    border: 1px solid var(--primary);
+    display: flex;
+    margin: auto;
+    margin-bottom: 20px;
+  }
+  .custom-btn.added {
+    background-color: #4E2FD2B2;
+  }
+  
+  .productCard .custom-btn {
+    width: fit-content;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    height: fit-content;
+  }
+  

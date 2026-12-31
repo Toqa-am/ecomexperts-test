@@ -1,0 +1,25 @@
+
+/* Bundle Maker */
+
+.stepper {
+
+    padding-right: 15px;
+    padding-left: 15px;
+  
+    opacity: 1;
+  
+  }
+  
+  .stepper p {
+    font-family: Gilroy-Medium;
+    font-weight: 400;
+    font-style: ☞;
+    font-size: 10px;
+    line-height: 100%;
+    letter-spacing: 1.6px;
+    vertical-align: middle;
+    text-transform: uppercase;
+  
+  }
+  
+  

@@ -1,6 +1,26 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Gilroy-Medium';
+  src: url('../src/assets/fonts/Gilroy-Medium.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
+
+  --secondry-bg: #EDF4FF;
+  --primary: #4E2FD2;
+  --green: #0AA288;
+  --green-bg: #1DF0BB0A;
+  --gray-C-500: #A8B2BD;
+  --Gray-C-Obsidian: #0B0D10;
+  --text-h: #1F1F1F;
+  --text: #1F1F1FBF;
+  --gray-border: #CED6DE;
+  --gray-c-600: #6F7882;
+
   --bg: #fff;
   --border: #e5e4e7;
   --code-bg: #f4f3ec;
@@ -51,61 +71,43 @@
 }
 
 #root {
-  width: 1126px;
+  width: 1200px;
   max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
+  margin: auto auto;
+  font-family: Gilroy-Regular;
 }
 
 body {
   margin: 0;
 }
 
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
+button {
+  cursor: pointer;
 }
+
 
 h1 {
   font-size: 56px;
   letter-spacing: -1.68px;
   margin: 32px 0;
+
   @media (max-width: 1024px) {
     font-size: 36px;
     margin: 20px 0;
   }
 }
+
 h2 {
   font-size: 24px;
   line-height: 118%;
   letter-spacing: -0.24px;
   margin: 0 0 8px;
+
   @media (max-width: 1024px) {
     font-size: 20px;
   }
 }
+
 p {
   margin: 0;
-}
-
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
-}
-
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
 }

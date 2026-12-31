@@ -1,4 +1,4 @@
-import QuantitySteppr from "./QuantityStepper";
+import QuantityStepper from "./QuantityStepper";
 
 export default function ItemReview({ item }) {
 
@@ -21,7 +21,7 @@ export default function ItemReview({ item }) {
                             {item.product.name}
                         </span>
                     </div>
-                    {item.product.category == "plan" ? "" : <QuantitySteppr item={item} />}
+                    {item.product.category == "plan" ? "" : <QuantityStepper item={item} />}
 
 
                 </div>

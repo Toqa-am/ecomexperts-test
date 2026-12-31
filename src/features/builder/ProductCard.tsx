@@ -1,5 +1,5 @@
 import Badge from "../../components/ui/Badge";
-import QuantitySteppr from "../review/components/QuantityStepper";
+import QuantityStepper from "../review/components/QuantityStepper";
 import Variant from "./Variant";
 import { useBundle } from "../../hooks/useBundle";
 import { createBundleItem } from "../../utils/bundleHelpers";
@@ -92,7 +92,7 @@ export default function ProductCard({ product }) {
             {/* Quantity and Price */}
 
             <div className="productCard-footer">
-              <QuantitySteppr item={selectedItem} />
+              <QuantityStepper item={selectedItem} />
 
               <div className="price">
                 {selectedItem.variant.compareAtPrice ? <span className="before">${selectedItem.variant.compareAtPrice}</span> : ""}

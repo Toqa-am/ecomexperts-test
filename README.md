@@ -23,7 +23,7 @@ git clone https://github.com/Toqa-am/ecomexperts-test.git
 2. Navigate to the project directory:
 
 ```bash
-cd bundle-builder
+cd ecomexperts-test
 ```
 
 3. Install dependencies:

@@ -4,7 +4,7 @@ import { Minus, Plus } from "lucide-react";
 import { useBundle } from "../../../hooks/useBundle";
 
 
-export default function QuantitySteppr({ item }) {
+export default function QuantityStepper({ item }) {
 
 
 
